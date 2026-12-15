@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta name="robots" content="noindex, nofollow" />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+    <link rel="icon" href="data:," />
+    <title>Mini Games Empire — Arcade</title>
+    <meta name="claude:search" content="A retro arcade cabinet drawn in pixel art, with a neon marquee, a glowing CRT screen, a joystick and buttons. Players unlock and equip 30 animated cabinet skins, then pick one of four original casual mini-games and play it inside the screen, full screen on phones. Genres include a block puzzle, a maze chase, a brick breaker and a colour sort puzzle." />
+    <style>:root{--u:6px}html,body{overscroll-behavior:none;touch-action:none;-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent;background:#07060d;height:100%;margin:0;overflow:hidden}body{background:radial-gradient(ellipse at 50% -10%, var(--sk-room-glow,#783cff59), transparent 60%), radial-gradient(circle at 20% 80%, #00dcff14 0 2px, transparent 3px) 0 0 / 46px 46px, radial-gradient(circle at 70% 30%, #ff3caa14 0 2px, transparent 3px) 0 0 / 38px 38px, var(--sk-room,#07060d);justify-content:center;align-items:center;display:flex}img,canvas.px{image-rendering:pixelated;image-rendering:crisp-edges}.cabinet{width:calc(100 * var(--u));filter:drop-shadow(0 calc(2 * var(--u)) calc(4 * var(--u)) #000c);flex-direction:column;align-items:stretch;display:flex;position:relative}.cabinet:before,.cabinet:after{content:"";top:calc(4 * var(--u));width:calc(3 * var(--u));background:var(--sk-side,repeating-linear-gradient(160deg, #1b1033 0 calc(3 * var(--u)), var(--na,#ff3fa4) calc(3 * var(--u)) calc(3.6 * var(--u)), #1b1033 calc(3.6 * var(--u)) calc(6 * var(--u)), var(--nb,#34e0ff) calc(6 * var(--u)) calc(6.6 * var(--u))));border:calc(.6 * var(--u)) solid var(--nt,#c6ff3d);border-radius:calc(1 * var(--u));position:absolute;bottom:0}.cabinet:before{left:calc(-2.4 * var(--u))}.cabinet:after{right:calc(-2.4 * var(--u))}.marquee{height:calc(var(--mh) * var(--u));background:var(--sk-marquee,linear-gradient(#2a124d, #12082a));border:calc(.8 * var(--u)) solid var(--sk-trim,#120a22);border-radius:calc(1.6 * var(--u)) calc(1.6 * var(--u)) 0 0;box-shadow:inset 0 0 calc(4 * var(--u)) color-mix(in srgb, var(--sk-glow,#ff3fa4) 60%, transparent), 0 0 calc(3 * var(--u)) color-mix(in srgb, var(--sk-glow,#ff3fa4) 35%, transparent);justify-content:center;align-items:center;display:flex;position:relative;overflow:hidden}.marquee canvas{max-width:92%;height:72%;animation:6s infinite buzz}@keyframes buzz{0%,92%,to{opacity:1}93%{opacity:.55}94%{opacity:1}96%{opacity:.7}}.bezel{background:var(--sk-bezel,linear-gradient(#1a1a22, #0d0d12));padding:calc(var(--bp) * var(--u));border-left:calc(.8 * var(--u)) solid var(--sk-trim,#120a22);border-right:calc(.8 * var(--u)) solid var(--sk-trim,#120a22)}.screen{width:calc(var(--sw) * var(--u));height:calc(var(--sh) * var(--u));border-radius:calc(2.4 * var(--u));box-shadow:0 0 0 calc(.8 * var(--u)) #000, 0 0 calc(3 * var(--u)) color-mix(in srgb, var(--nb,#34e0ff) 25%, transparent);background:#000;margin:0 auto;position:relative;overflow:hidden}#hub,#play{border:0;width:100%;height:100%;position:absolute;inset:0}#play{background:#000}.crt{pointer-events:none;z-index:5;border-radius:inherit;background:linear-gradient(115deg,#ffffff12 0 18%,#0000 30%),repeating-linear-gradient(0deg,#0000002e 0 1px,#0000 1px 3px),radial-gradient(#0000 62%,#0000008c 100%);position:absolute;inset:0}.screen.power{animation:.42s ease-out power}@keyframes power{0%{filter:brightness(3)contrast(.4);transform:scaleY(.02)}45%{transform:scaleY(1.04)}to{filter:none;transform:none}}.screen.full{z-index:50;border-radius:0;width:100vw;height:100dvh;position:fixed;inset:0}.screen.full .crt{display:none}body.fullplay .cabinet{filter:none}.panel{height:calc(var(--ph) * var(--u));background:var(--sk-panel,linear-gradient(170deg, #3a1d6e, #1b0f38 70%));border:calc(.8 * var(--u)) solid var(--sk-trim,#120a22);border-top:calc(1 * var(--u)) solid var(--nt,#c6ff3d);transform-origin:top;border-radius:0 0 calc(1.2 * var(--u)) calc(1.2 * var(--u));padding:0 calc(6 * var(--u));justify-content:space-around;align-items:center;display:flex;position:relative}.stick{width:calc(14 * var(--u));height:calc(14 * var(--u));touch-action:none;cursor:grab;position:relative}.stick .base{box-shadow:0 calc(.6 * var(--u)) 0 #000;background:radial-gradient(circle at 40% 35%,#333,#000);border-radius:50%;position:absolute;inset:22%}.stick .shaft{width:calc(1.6 * var(--u));height:calc(6 * var(--u));margin-left:calc(-.8 * var(--u));transform-origin:bottom;background:linear-gradient(90deg,#888,#eee,#777);transition:transform 70ms;position:absolute;bottom:50%;left:50%}.stick .ball{left:50%;top:calc(-3.6 * var(--u));width:calc(5.6 * var(--u));height:calc(5.6 * var(--u));margin-left:calc(-2.8 * var(--u));background:radial-gradient(circle at 35% 30%, var(--bl1,#ff9aa8), var(--bl2,#e01b3c) 45%, var(--bl3,#7a0618));border-radius:50%;position:absolute}.btns{gap:calc(4 * var(--u));align-items:center;display:flex}.btn{align-items:center;gap:calc(1 * var(--u));flex-direction:column;display:flex}.btn button{width:calc(9 * var(--u));height:calc(9 * var(--u));border:calc(.7 * var(--u)) solid #111;cursor:pointer;box-shadow:0 calc(1 * var(--u)) 0 #000, inset 0 calc(-.8 * var(--u)) 0 #00000059;border-radius:50%;transition:transform 60ms,box-shadow 60ms}.btn button.down,.btn button:active{transform:translateY(calc(.8 * var(--u)));box-shadow:0 calc(.2 * var(--u)) 0 #000, inset 0 calc(-.4 * var(--u)) 0 #00000059}#btn-start{--b1:var(--bs1,#efffb0);--b2:var(--bs2,#8fd61a);--b3:var(--bs3,#3f6b05)}#btn-back{--b1:var(--bb1,#ffc2c8);--b2:var(--bb2,#e01b3c);--b3:var(--bb3,#6d0414)}#btn-sound{--b1:var(--bn1,#c2f3ff);--b2:var(--bn2,#2fb6e0);--b3:var(--bn3,#0a4a63);width:calc(6 * var(--u));height:calc(6 * var(--u))}#btn-start,#btn-back,#btn-sound{background:radial-gradient(circle at 35% 30%, var(--b1), var(--b2) 55%, var(--b3))}.btn canvas{height:calc(2.2 * var(--u))}.kick{height:calc(var(--kh) * var(--u));background:var(--sk-body,#120a22);margin:0 calc(3 * var(--u));border-radius:0 0 calc(1 * var(--u)) calc(1 * var(--u));justify-content:center;align-items:center;display:flex}.kick .coin{padding:calc(1 * var(--u)) calc(2.4 * var(--u));border:calc(.4 * var(--u)) solid #555;border-radius:calc(.6 * var(--u));background:#1d1d24;line-height:0}.kick .coin canvas{height:calc(2.6 * var(--u))}[hidden]{display:none!important}</style>
+    <script type="module" crossorigin src="./assets/index-BUiTeS47.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BvLl0D7b.css">
+  </head>
+  <body>
+    <div class="cabinet" id="cabinet">
+      <div class="marquee"><canvas id="marquee" class="px"></canvas></div>
+      <div class="bezel">
+        <div class="screen" id="screen">
+          <div id="hub"></div>
+          <iframe id="play" title="Game" hidden allow="autoplay; fullscreen"></iframe>
+          <div class="crt"></div>
+        </div>
+      </div>
+      <div class="panel">
+        <div class="stick" id="stick" aria-label="Joystick"><div class="base"></div><div class="shaft"><div class="ball"></div></div></div>
+        <div class="btns">
+          <div class="btn"><button id="btn-skins" aria-label="Skin collection"></button><canvas class="px" data-label="SKINS"></canvas></div>
+          <div class="btn"><button id="btn-sound" aria-label="Sound"></button><canvas class="px" data-label="SOUND"></canvas></div>
+          <div class="btn"><button id="btn-back" aria-label="Back"></button><canvas class="px" data-label="BACK"></canvas></div>
+          <div class="btn"><button id="btn-start" aria-label="Start"></button><canvas class="px" data-label="START"></canvas></div>
+        </div>
+      </div>
+      <div class="kick"><div class="coin"><canvas class="px" data-label="FREE PLAY" data-color="#ffb43c"></canvas></div></div>
+    </div>
+    <!-- Filtro per il glitch: canali rosso e blu sfalsati. -->
+    <svg width="0" height="0" style="position: absolute" aria-hidden="true">
+      <filter id="rgb-split" color-interpolation-filters="sRGB">
+        <feColorMatrix in="SourceGraphic" type="matrix" values="1 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 1 0" result="r" />
+        <feOffset in="r" dx="4" dy="0" result="r2" />
+        <feColorMatrix in="SourceGraphic" type="matrix" values="0 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 1 0" result="gb" />
+        <feOffset in="gb" dx="-3" dy="0" result="gb2" />
+        <feBlend in="r2" in2="gb2" mode="screen" />
+      </filter>
+    </svg>
+  </body>
+</html>
